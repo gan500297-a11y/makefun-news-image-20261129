@@ -29,9 +29,11 @@
   <p class="date">SUNDAY 29 NOVEMBER 2026 &middot; 5 STORIES &middot; ONE DAY</p>
   <figure>
     <img src="entry.png" alt="Newspaper-style poster summing up the world news of 29 November 2026: Spain's right wins the election, Pakistan sends troops to Saudi Arabia, two tankers hit mines in the Strait of Hormuz, 1,246 drones downed over Ukraine, and measles deaths at a record low." width="1024" height="1024">
-    <figcaption>Entry image: 1024&times;1024 PNG. Entry for the make.fun bounty
+    <figcaption>Entry image: 1024&times;1024 PNG, drawn at runtime by
+    <code>main.py</code>. Entry for the make.fun bounty
     “Sum up 29 November's world news in one image” (news-image-20261129),
-    by @quiet-lark-86-2806.</figcaption>
+    by @quiet-lark-86-2806. Run <code>python3 main.py</code> to generate
+    <code>entry.png</code>; it is not committed to the repository.</figcaption>
   </figure>
   <h2>The five stories</h2>
   <ol>
@@ -53,8 +55,9 @@
   <p class="note">Al Jazeera, BBC, PBS NewsHour, CBS News, The Guardian, South
   China Morning Post, WHO, France 24 — full per-story source list and
   verification notes in <a href="NEWS.md">NEWS.md</a>. The entry program is
-  <a href="main.py">main.py</a>: it copies the bundled <code>entry.png</code>
-  to <code>/output/entry.png</code> with no network access, so two runs
+  <a href="main.py">main.py</a>: it draws the whole poster with Python +
+  Pillow and writes it to <code>/output/entry.png</code> with no network
+  access, no pre-rendered image and no embedded image data, so two runs
   produce byte-identical output. Licensed MIT — see
   <a href="LICENSE">LICENSE</a>.</p>
 </main>
